@@ -12,3 +12,10 @@ The `libft.h` header has:
    * Functions for the linked list;
    * functions for the binary tree.
 * Utilizes default Clang headers: `stdlib.h` and `unistd.h`.
+
+# gnl.h
+
+The `gnl.h` header has:
+* Functions that the project Get_Next_Line need;
+* Minimum `BUFFER_SIZE` of 42;
+* Default Clang headers: `stdlib.h` and `unistd.h`.
