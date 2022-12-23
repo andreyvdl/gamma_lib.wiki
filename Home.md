@@ -1,3 +1,3 @@
 # Welcome to the gamma_lib wiki!
 
-Please use the side bar to read the documentation. 😉
+Please use the side bar or the table of content to read the documentation. 😉
