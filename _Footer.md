@@ -1,1 +1,0 @@
-Gamma_lib© was made with 🥲 by [Andrey](https://github.com/andreyvdl).
